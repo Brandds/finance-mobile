@@ -38,7 +38,7 @@ export default function ProfileScreen() {
   const navigation = useNavigation<NavigationProps>();
   const { theme, toggleTheme } = useThemeStore();
   
-  const { handleLogout } = useProfile();
+  const { handleHelp, handleLogout } = useProfile();
   const avatar = useAvatar();
   const sheet = useRef<AppBottomSheetRef>(null);
   const themeColors = useTheme();
@@ -82,10 +82,6 @@ export default function ProfileScreen() {
     value: boolean
   ) => {
     console.log("Biometria:", value);
-  };
-
-  const handleHelp = () => {
-    console.log("Ajuda");
   };
 
   const handleTerms = () => {
