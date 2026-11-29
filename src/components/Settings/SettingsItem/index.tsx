@@ -18,6 +18,7 @@ export default function SettingsItem({
   title,
   value,
   onPress,
+  accessibilityRole,
   divider = true,
   showChevron = true,
 }: SettingsItemProps) {
@@ -27,6 +28,7 @@ export default function SettingsItem({
     <>
       <Pressable
         onPress={onPress}
+        accessibilityRole={accessibilityRole}
         style={({ pressed }) => [
           styles.container,
           pressed && styles.pressed,
@@ -37,7 +39,7 @@ export default function SettingsItem({
             {icon}
           </View>
 
-          <Typography variant="body1">
+          <Typography variant="body1" style={styles.title}>
             {title}
           </Typography>
         </View>

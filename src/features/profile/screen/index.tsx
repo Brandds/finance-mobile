@@ -88,10 +88,6 @@ export default function ProfileScreen() {
     console.log("Ajuda");
   };
 
-  const handleTerms = () => {
-    console.log("Termos");
-  };
-
   return (
     <Screen
       scrollable
@@ -137,7 +133,6 @@ export default function ProfileScreen() {
 
           <SupportSection
             onHelpPress={handleHelp}
-            onTermsPress={handleTerms}
           />
 
           <LogoutSection
