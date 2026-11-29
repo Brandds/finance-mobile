@@ -29,6 +29,10 @@ export const styles = StyleSheet.create({
     alignItems: "center",
   },
 
+  title: {
+    flexShrink: 1,
+  },
+
   rightContent: {
     flexDirection: "row",
     alignItems: "center",
